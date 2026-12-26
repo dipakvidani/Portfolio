@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import { profile } from "@/lib/profile";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Dipak Vidani — Software Developer",
-  description: "Portfolio of Dipak Vidani, a software developer in Ahmedabad building thoughtful web applications with React, Next.js, Node.js and SQL.",
+  title: `${profile.name} — ${profile.title} at DEV IT`,
+  description: "Portfolio of Dipak Vidani, software developer at Dev Information Technology Limited in Ahmedabad. Explore experience, full-stack web projects, React, Next.js, Node.js, MongoDB and SQL.",
   openGraph: {
-    title: "Dipak Vidani — Software Developer",
-    description: "Building useful digital products with thoughtful engineering.",
+    title: `${profile.name} — ${profile.title} at DEV IT`,
+    description: "Explore my professional journey, full-stack development projects and technical skills.",
     type: "website",
   },
 };
